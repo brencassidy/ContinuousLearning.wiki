@@ -44,4 +44,11 @@ Internally however, CosmosDB always stores your data as Atom Record Sequence.
 
 
 ## Horizontal Partitioning
-
+**Partition Keys**
+* CosmosDB automatically will create partitions as data fills up in a container.  This is done behind the scenes to a caller. The only reason to understand how this works is due to the choosing of a partition key.
+* How to choose a property to scale?  Each key value is hashed.  Hashed values determine the physical partition for storing each item.  Cosmos has the ability to host many keys within one partition so long as their is free space, in essence lowers amount of partitions.
+* Queries are most efficient if it is within the same partition. Transactions also should be done in a single partition to update many at the same time.
+* Examples: 
+    - User Profile Data: Key to be a UserId
+    - IoT Data: Key is the DeviceId [Cars would be the VIN]
+    - Multi-tenant Architechture: TenantId 
