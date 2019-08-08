@@ -52,3 +52,5 @@ Internally however, CosmosDB always stores your data as Atom Record Sequence.
     - User Profile Data: Key to be a UserId
     - IoT Data: Key is the DeviceId [Cars would be the VIN]
     - Multi-tenant Architechture: TenantId 
+
+## Globally Distributing Data
