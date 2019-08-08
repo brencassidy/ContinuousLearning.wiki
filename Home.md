@@ -1,1 +1,1 @@
-# Subjects
+[Learning Azure Cosmos DB](https://github.com/brencassidy/ContinuousLearning/wiki/Learning-Azure-Cosmos-DB)
