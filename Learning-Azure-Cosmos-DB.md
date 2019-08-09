@@ -51,6 +51,20 @@ Internally however, CosmosDB always stores your data as Atom Record Sequence.
 * Examples: 
     - User Profile Data: Key to be a UserId
     - IoT Data: Key is the DeviceId [Cars would be the VIN]
-    - Multi-tenant Architechture: TenantId 
+    - Multi-tenant Architecture: TenantId 
 
-## Globally Distributing Data
+## SQL API For a Document Model
+* Relational VS Document:
+    - Documents are stores as JSONs with properties
+    - Schema-Free in a Document Store but in a Relational it is a strongly-types schema.  Easy to add properties.
+    - Data normalization is highly normalized in Relational (e.g. User Table and then a Holding Table joined on a userId). Documents are typically de-normalized.  Everything should be contained in the same document, this reduces the ORM layer overhead.
+
+* Resource Properties, Self-Links, and URIs
+     id: User-defined unique ID (can be set by you if you would like, default GUID)
+     _rid: resource Id
+     _ts: Timestamp of last updated epoch value
+     _etag: GUID used for optimistic concurrency
+     _self: URI path to the resource
+     _attachments: URI path suffix to the resource attachments
+
+
