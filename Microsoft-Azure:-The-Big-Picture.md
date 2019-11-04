@@ -1,4 +1,4 @@
-# Microsoft Azure Overview
+### Microsoft Azure Overview
 * What is a cloud?  
          - IaaS using their Infrastructure, using their VMs and applying your own patches and OS but using their hardware.
          - PaaS using their Platform where you do not need to manage the OS patches manually but you are using their platform to quickly deploy your own applications.
@@ -9,12 +9,27 @@
           - Lower overall cost up front
           - With some pre-existing software to leverage new solutions can become available to you.
 
-# Microsoft Azure - Compute
+### Microsoft Azure - Compute
+* Resources you need to run your code: CPU, Memory, Disk Space are resources you can utilize.
 
-# Microsoft Azure - Data Storage
-# Microsoft Azure - Messaging
-# Microsoft Azure - Data Processing
-# Microsoft Azure - Networking 
-# Microsoft Azure - Services
-# Microsoft Azure - Active Directory
-# Microsoft Azure - Management
+* Options: IaaS provides Containers and VMs and the PaaS offering gives Web Apps and Cloud Services.
+1. Virtual Machines: Operating system of choice (Linux, Windows), prebuilt images, varying sizes for different loads (High CPU, Low CPU, High Storage).  Customer gets to apply patching and OS upgrades.
+2. Containers: They are more lightweight, do not contain most extra OS components like registries, file systems.  They allow you to chain many different containers onto one another. I.E Linux container base, Ruby code deployed on top, and application on another higher container. This has Docker client support on Windows.
+3. Cloud Services: Define Web/Worker Roles and package all the application code.  Customers can define number of instances of this that are deployed.  This is managed through Azure Service Fabric.
+4. Web Apps: For your Web Application code deployed it is hosted through IIS. Web Apps provide source control so customers can use Git, VS Online, etc. Auto deploy the Test or Prod on merges.
+
+* Azure App Services: Web Apps, API Apps, Mobile Apps, Logic Apps
+
+### Microsoft Azure - Data Storage
+* Data: Data is expanding rapidly, there are many ways to capture, various types and use.  Storage needs to be done at a global scale now.
+* Types of Data Store: Relational [SQL DB], Key/Value [store objects not strings], Blob [files, images], Documents [NoSQL - JSON], Graph [Nodes - People in a network related to eachother, locations], Column.
+* Microsoft Azure Paas Data Storage Available: AzureSQL, MySQL, Storage Tables, Redis, Storage Blobs, File Services, documentdb, RavenHQ, Mongo
+* Microsoft Azure IaaS Data Storage Available: Relational [SQL Server, Oracle DB, Postgre], Key/Value [Redis, Riak, Memcached], Graph [Neo4j, Dex, OrientDB], Document [MongoB, CouchDB], Column [Cassandra, HBase].
+* Data Lakes: Massively scalable storage, store data in their native formats, and provide extremely high throughput.
+
+### Microsoft Azure - Messaging
+### Microsoft Azure - Data Processing
+### Microsoft Azure - Networking 
+### Microsoft Azure - Services
+### Microsoft Azure - Active Directory
+### Microsoft Azure - Management
