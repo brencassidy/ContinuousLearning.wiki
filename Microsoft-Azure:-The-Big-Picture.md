@@ -28,6 +28,14 @@
 * Data Lakes: Massively scalable storage, store data in their native formats, and provide extremely high throughput.
 
 ### Microsoft Azure - Messaging
+* Messaging may relate to: Inter-system (back-end to front-end, user notifications, IoT)
+* Azure Service bus provides many of these services: Relay, Brokered Messaging, Notification Hubs, Event Hubs
+* Service Bus Relay - To help connect two services that may be hidden behind firewalls, rather then set up a VPN they can share a node over a complicated real time network.
+* Service Bus Queues - Since not all systems might not be real time we may want to use the Queue. Applications can post messages into the queue and when customer nodes connect to the queue the message is then relayed down to them.
+* Service Bus Topics - A queue but where multiple subscriptions can connect to the queue and listen to filtered data where they may hear the same message or individual messages.
+* Notification Hubs - Allows for highly scaleable push notifications.  The client application registers on a notification hub and the subscribers then again subscribe.  The hub deals with how to push to whichever device you would like (iOS, Android, Windows).
+* Event Hub - The hub receives large amounts of messages from devices and will slowly allow you to pull the data from the event hub. This helps you to ingest a large amount of data from messaging and begin data processing on it.
+
 ### Microsoft Azure - Data Processing
 ### Microsoft Azure - Networking 
 ### Microsoft Azure - Services
