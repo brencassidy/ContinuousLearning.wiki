@@ -37,6 +37,14 @@
 * Event Hub - The hub receives large amounts of messages from devices and will slowly allow you to pull the data from the event hub. This helps you to ingest a large amount of data from messaging and begin data processing on it.
 
 ### Microsoft Azure - Data Processing
+* What is data processing?  
+    Analytics processing to find patterns
+    Descision making based off the data
+    Prediction, whether to act in the future based off a trend
+    Moving and transforming, simply to allow for easier processing.
+* Azure SQL Data Warehouse: Leveraging Azure Storage and Compute to unify with a SQL Server. Contains scaling needed in the cloud.
+* HDInsight: Hadoop services running in Azure that integrates with Excel, and coordinate on-premise clusters.
+* Azure Data Lake Analytics: Take information from ADL to be processed via USQL 
 ### Microsoft Azure - Networking 
 ### Microsoft Azure - Services
 ### Microsoft Azure - Active Directory
