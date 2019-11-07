@@ -44,8 +44,14 @@
     Moving and transforming, simply to allow for easier processing.
 * Azure SQL Data Warehouse: Leveraging Azure Storage and Compute to unify with a SQL Server. Contains scaling needed in the cloud.
 * HDInsight: Hadoop services running in Azure that integrates with Excel, and coordinate on-premise clusters.
-* Azure Data Lake Analytics: Take information from ADL to be processed via USQL 
+* Azure Data Lake Analytics: Take information from ADL to be processed via USQL which can be created through Visual Studio.
+* Azure Stream Analytics: Real-time data analytics for data coming from messaging notifications and IoT applications.
+
 ### Microsoft Azure - Networking 
+* Networking the Azure Resources together: Assume you want to connect your VMs inside a DC, or connect to your local on prem DC.  
+* Virtual Network: You manage it all, the subnets, IP routing.  Allows you to control the AD or DNS you want to connect your machines.
+* Hybrid Network Solutions: Site to site or Point to site VPN. Or Express Route connection.
+
 ### Microsoft Azure - Services
 ### Microsoft Azure - Active Directory
 ### Microsoft Azure - Management
